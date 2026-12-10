@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Greetings from test1"
+echo "GREETINGS FROM TEST1"
